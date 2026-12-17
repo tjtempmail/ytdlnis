@@ -7,9 +7,12 @@ env:
 permissions: {}
 
 on:
+  workflow_dispatch:
+
   push:
     branches:
       - "**"
+
   workflow_call:
 
 jobs:
